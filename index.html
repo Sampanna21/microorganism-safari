@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microorganism Safari</title>
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+
+  <!--  Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">🦠 Micro-organism Safari</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!--  Hero Section -->
+  <section class="bg-light text-dark text-center p-5">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Welcome to the Microorganism Safari</h1>
+      <p class="lead">Step into the invisible world and explore fascinating microbes that shape life on Earth.</p>
+      <a href="#micro-cards" class="btn btn-primary btn-lg mt-3">Start Exploring</a>
+    </div>
+  </section>
+
+  <!--  Cards Section -->
+  <section id="micro-cards" class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-md-3">
+            <a href="bacteria.html" style="text-decoration: none; color: inherit;">
+                <div class="card shadow-sm h-100">
+                    <img src="https://images.theconversation.com/files/591801/original/file-20240502-18-ucibla.jpg?ixlib=rb-4.1.0&q=45&auto=format&w=926&fit=clip" 
+                        class="card-img-top" alt="Bacteria">
+                    <div class="card-body">
+                        <h5 class="card-title">Bacteria</h5>
+                        <p class="card-text">Tiny organisms that can be both helpful (yogurt, medicine) and harmful (infections).</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-md-3">
+           <a href="fungi.html" style="text-decoration: none; color: inherit;">
+            <div class="card shadow-sm h-100">
+                <img src="https://cff2.earth.com/uploads/2024/10/10072808/Fungi-talk.jpg" 
+                    class="card-img-top" alt="Fungi">
+                <div class="card-body">
+                    <h5 class="card-title">Fungi</h5>
+                    <p class="card-text">Mushrooms and yeasts—some help make bread and antibiotics, others cause diseases.</p>
+                </div>
+            </div>
+           </a>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-md-3">
+            <a href="protozoa.html" style="text-decoration: none; color: inherit;">
+          <div class="card shadow-sm h-100">
+            <img src="https://t4.ftcdn.net/jpg/13/89/77/53/360_F_1389775366_8GwdlvYm8oHjsdeqRnNXnMSMnF8pCYkU.jpg" 
+                 class="card-img-top" alt="Protozoa">
+            <div class="card-body">
+              <h5 class="card-title">Protozoa</h5>
+              <p class="card-text">Single-celled organisms that live in water and soil, some cause malaria or dysentery.</p>
+            </div>
+          </div>
+          </a>
+        </div>
+        <!-- Card 4 -->
+        <div class="col-md-3">
+            <a href="virus.html" style="text-decoration: none; color: inherit;">
+                <div class="card shadow-sm h-100">
+                    <img src="https://news.northeastern.edu/wp-content/uploads/2021/12/covid_1400.jpg?w=287&h=287&crop=1" 
+                        class="card-img-top" alt="Virus">
+                    <div class="card-body">
+                        <h5 class="card-title">Viruses</h5>
+                        <p class="card-text">Strange particles that invade living cells, like COVID-19, flu, or even bacteriophages.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </a>
+    </div>
+  </section>
+
+  <!--  Footer -->
+  <footer class="bg-dark text-light text-center py-3">
+    <p class="mb-0">© 2025 Microorganism Safari | Explore the Invisible</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
